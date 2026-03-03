@@ -1,0 +1,18 @@
+{
+    "name": "SpectrumCore",
+    "short_name": "SpectrumCore",
+    "description": "Visualizador de música y video en tiempo real",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#111",
+    "theme_color": "#ff00cc",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "icon.svg",
+            "type": "image/svg+xml",
+            "sizes": "512x512",
+            "purpose": "any maskable"
+        }
+    ]
+}

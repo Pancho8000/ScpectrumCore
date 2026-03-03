@@ -1,0 +1,107 @@
+body {
+    background: radial-gradient(circle at center, #1a1a2e 0%, #0f0f1a 100%);
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#container {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    z-index: 10;
+    position: relative;
+}
+
+h1 {
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #00f260 0%, #0575e6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    text-shadow: 0 0 30px rgba(5, 117, 230, 0.3);
+}
+
+.controls {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 25px 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.controls:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Ocultar input file original */
+#file-input {
+    display: none;
+}
+
+/* Botón personalizado */
+.custom-file-upload {
+    background: linear-gradient(45deg, #ff00cc, #3333ff);
+    padding: 12px 24px;
+    border-radius: 50px;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(51, 51, 255, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.custom-file-upload:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(255, 0, 204, 0.6);
+}
+
+.icon {
+    font-size: 1.2rem;
+}
+
+audio, video {
+    width: 320px;
+    max-height: 240px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    /* Estilizar audio nativo es limitado, pero podemos darle borde redondeado */
+}
+
+/* Para navegadores Webkit (Chrome, Safari, Edge) */
+audio::-webkit-media-controls-panel, video::-webkit-media-controls-panel {
+    background-color: #f1f3f4;
+}
+
+canvas {
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 1200px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+}
